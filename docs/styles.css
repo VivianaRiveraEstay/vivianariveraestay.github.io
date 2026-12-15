@@ -1,0 +1,48 @@
+/* White background, two typefaces, and blue accents inspired by SOLABIMA. */
+:root { --ink:#171717; --blue:#005493; --line:#e8e8e8; }
+html { font-size: 19px; }
+body { margin:0; background:#fff; color:var(--ink); font:19px/1.65 "Helvetica Neue",Helvetica,Arial,sans-serif; }
+a {color:var(--blue);text-decoration:none} a:hover {color:var(--blue);text-decoration:underline}
+h1,h2,h3,h4,.navbar-brand {font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);font-weight:700;}
+h1 {font-size:42px;line-height:1.12;letter-spacing:-1.5px;margin-bottom:16px}
+h2 {font-size:30px;line-height:1.2;letter-spacing:-.6px;margin-bottom:25px;border:none;padding:0}
+h3 {font-size:22px;margin-bottom:8px;line-height:1.35}
+p {margin-bottom:16px}
+.navbar {background:white!important;border-bottom:1px solid var(--line);padding:18px 0;}
+.navbar .navbar-container {max-width:1160px;margin:auto;padding:0 36px;gap:22px;}
+.navbar-brand {font-size:19px;letter-spacing:0;color:var(--ink)!important;}
+.navbar .nav-link {font-size:17px;color:var(--ink)!important;}
+.navbar .nav-link.active,.navbar .nav-link:hover {color:var(--blue)!important;text-decoration:underline;text-underline-offset:5px;}
+.nav-footer {border-top:1px solid var(--line);background:#fff;}
+main {padding-bottom:3rem;}
+#quarto-content main:has(.home-wrap) {margin-top:0!important; padding:0!important;max-width:none!important;}
+.home-wrap {max-width:1160px;width:100%;margin:auto;padding:52px 36px 64px;box-sizing:border-box;}
+.home-wrap h1,.home-wrap h2,.home-wrap h3,.home-wrap p {margin-top:0;}
+.home-wrap h1 {font-size:42px;margin-bottom:16px;}
+.mono {font-family:"Andale Mono","SFMono-Regular",Consolas,monospace;font-size:17px;color:var(--blue);line-height:1.65;}
+.hero {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,310px);gap:58px;align-items:start;}
+.hero .photo {width:100%;height:auto!important;display:block;border-radius:3px;object-fit:contain;aspect-ratio:auto;}
+.affiliation {font-size:18px;margin-top:24px!important;line-height:1.5;}
+.links {font-size:17px;display:flex;gap:24px;flex-wrap:wrap;margin-top:22px;}
+.research {margin-top:48px;border-top:1px solid #ddd;padding-top:30px;}
+.topic {display:grid;grid-template-columns:112px minmax(0,1fr);gap:26px;align-items:center;padding:20px 0;border-bottom:1px solid #ededed;}
+.topic p {margin:0;}
+.topic img {width:112px;height:100px;object-fit:contain;display:block;}
+.methods {margin-top:36px;}
+.methods p {color:#3e3e3e;}
+.publication {border-bottom:1px solid var(--line);padding:.8rem 0;}
+.publication p {margin-bottom:.45rem;}
+@media(max-width:720px){.home-wrap{padding:30px 22px}.navbar .navbar-container{padding:0 22px}.hero{grid-template-columns:1fr;gap:24px}.hero .photo{max-width:320px}.home-wrap h1{font-size:36px}.topic{grid-template-columns:80px minmax(0,1fr);gap:16px}.topic img{width:80px;height:80px}}
+
+/* Keep the home page name and research subtitle together. */
+.hero-heading { margin: 0 0 24px; padding: 0; }
+.hero-name { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 42px; font-weight: 700; line-height: 1.12; letter-spacing: -1.5px; color: var(--ink); margin: 0 0 10px; padding: 0; }
+.home-wrap .hero-subtitle { margin: 0; padding: 0; line-height: 1.5; }
+@media (max-width: 720px) { .hero-name { font-size: 36px; } }
+
+/* Academic affiliations and contact links below the original photograph. */
+.affiliations {margin-top:24px;}
+.home-wrap .affiliations .affiliation {margin:0 0 16px!important;line-height:1.5;}
+.profile-column {min-width:0;}
+.profile-contact {display:flex;flex-direction:column;gap:4px;margin-top:14px;font-size:16px;line-height:1.5;text-align:center;overflow-wrap:anywhere;}
+@media(max-width:720px){.profile-column{max-width:320px;width:100%;}}

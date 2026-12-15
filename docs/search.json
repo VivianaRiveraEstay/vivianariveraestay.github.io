@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum vitae",
+    "section": "",
+    "text": "Download my CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum vitae",
+    "section": "Education",
+    "text": "Education\n\nPh.D. in Applied Mathematical Modeling, Universidad Católica del Maule, Chile (2025).\nM.S. in Sciences, Mathematics, Universidad Técnica Federico Santa María, Chile (2016).\nDegree in Mathematics, Pontificia Universidad Católica de Valparaíso, Chile (2014)."
+  },
+  {
+    "objectID": "cv.html#academic-appointments",
+    "href": "cv.html#academic-appointments",
+    "title": "Curriculum vitae",
+    "section": "Academic appointments",
+    "text": "Academic appointments\n\nIncoming HFSP Postdoctoral Fellow, Stellenbosch University, South Africa (2027–2029).\nInstructor (Research and Teaching), Universidad Arturo Prat, Chile (2025–2026)."
+  },
+  {
+    "objectID": "cv.html#research-visits",
+    "href": "cv.html#research-visits",
+    "title": "Curriculum vitae",
+    "section": "Research visits",
+    "text": "Research visits\n\nValdovinos Lab, University of California, Davis, USA (2024).\nUniversidad Técnica Federico Santa María, Chile (2025)."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Google Scholar profile"
+  },
+  {
+    "objectID": "publications.html#selected-publications",
+    "href": "publications.html#selected-publications",
+    "title": "Publications",
+    "section": "Selected publications",
+    "text": "Selected publications\n\n2026\n\nDispersal asymmetry and dispersal distance shape dynamics and extinction risk in predator–prey metacommunities\nRivera-Estay, V., Valencia, D. E., Ávila-Thieme, M. I., Zucconi, M., Valdovinos, F. S., & Navarrete, S. A. (2026). Journal of Theoretical Biology.\nDOI: 10.1016/j.jtbi.2026.112613\n\n\nDispersal as a stabilizing force against adaptation-induced oscillations under climate warming\nRivera-Estay, V., Taranjot, K., & Valdovinos, F. S. (2026). Ecological Modelling.\nDOI: 10.1016/j.ecolmodel.2026.111604\n\n\n\n2025\n\nStudying the role of phenotypic change in biological invasion success through mathematical modeling\nRivera-Estay, V., Córdova-Lepe, F., Moreno-Gómez, F. N., Gutiérrez, R., & Benítez, H. (2025). Journal of Mathematical Biology.\nDOI: 10.1007/s00285-025-02288-9\n\n\nPredation and exploitative competition in a two-dimensional system\nGómez-Hernández, E. A., Rivera-Estay, V., & Romero-Parada, L. M. (2025). Revista de Modelamiento Matemático de Sistemas Biológicos.\n\n\nA predation model considering a generalist predator and the Rosenzweig functional response\nRivera-Estay, V., Rojas-Palma, A., & González-Olivares, E. (2025). Mathematical Modelling and Analysis.\nDOI: 10.3846/mma.2025.22892\n\n\nMultiple local and global bifurcations and their role in quorum sensing dynamics\nHarris, M., Rivera-Estay, V., Aguirre, P., & Breña-Medina, V. F. (2025). ANZIAM Journal.\nDOI: 10.1017/S1446181125000100\n\n\n\n2024\n\nExploring the effects of competition and predation on the success of biological invasion through mathematical modeling\nRivera-Estay, V., Córdova-Lepe, F., Moreno-Gómez, F. N., Benitez, H., & Gutiérrez, R. (2024). Scientific Reports, 14(1), 4416.\nDOI: 10.1038/s41598-024-53344-1\n\n\n\n2022\n\nA Leslie–Gower type predator-prey model considering herd behavior\nGonzález-Olivares, E., Rivera-Estay, V., Rojas-Palma, A., & Vilches-Ponce, K. (2022). Ricerche di Matematica, 1–24.\nDOI: 10.1007/s11587-022-00694-5\n\n\n\n2020\n\nStudy of a Tritrophic Food Chain Model with Non-differentiable Functional Response\nRivera, V., & Aguirre, P. (2020). Acta Applicandae Mathematicae, 165(1), 19–43.\nDOI: 10.1007/s10440-019-00239-3\n\n\nDynamics of a Class of Leslie–Gower Predation Models with a Non-Differentiable Functional Response\nRivera-Estay, V., González-Olivares, E., Rojas-Palma, A., & Vilches-Ponce, K. (2020). In Applied Mathematical Analysis: Theory, Methods, and Applications (pp. 433–457). Springer, Cham.\nDOI: 10.1007/978-3-319-99918-0-14"
+  },
+  {
+    "objectID": "publications.html#manuscripts",
+    "href": "publications.html#manuscripts",
+    "title": "Publications",
+    "section": "Manuscripts",
+    "text": "Manuscripts\n\nCoexistence and ecological collapse in a semi-arid food-web model under varying levels of invasive European rabbit control\nRivera-Estay, V., Acosta-Tovar, A., Ávila-Thieme, M. I., Gübelin, P., Mann-Vollrath, F., Chinga, J., Riquelme, C., & Correa-Cuadros, J. P. (2026).\nUnder revision."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Viviana Rivera-Estay",
+    "section": "",
+    "text": "Viviana Rivera-EstayApplied mathematicianNonlinear dynamics & mathematical modelingI am an applied mathematician with a Ph.D. in Applied Mathematical Modeling from Universidad Católica del Maule, Chile. My research combines analytical and numerical approaches to investigate stability, bifurcations, and complex dynamics in differential equations.Building on this mathematical foundation, I develop mechanistic models to understand how species interactions, dispersal, adaptation, and environmental variability shape ecological and eco-evolutionary dynamics across temporal and spatial scales.I use mathematical analysis, numerical continuation, and computational simulations to identify the mechanisms underlying persistence, coexistence, and extinction.Academic and Researcher (2025–2026)Universidad Arturo Prat, Iquique, ChileIncoming HFSP Postdoctoral Fellow (2027–2029)Stellenbosch University, South AfricaGoogle Scholar ↗GitHub ↗vriverae@unap.clvivianarivera.mate@gmail.com\nResearchBiological invasionsMy research explores the mechanisms driving invasion success and its consequences for native communities, focusing on species interactions, phenotypic adaptation, propagule pressure, and the conditions for coexistence, invasion failure, and ecological collapse.Marine dispersal and food-web dynamicsI investigate how spatial connectivity, dispersal asymmetry, dispersal distance, trophic interactions, and environmental variability influence ecological stability and persistence, particularly in marine upwelling ecosystems under climate change.Nonlinear dynamics and bifurcation theoryI study the qualitative behavior of nonlinear differential equations, focusing on stability, local and global bifurcations, nonsmooth systems, and transitions between dynamical regimes using analytical methods and numerical continuation.\nMathematical and computational methodsNonlinear dynamical systems · Differential equations · Stability and bifurcation analysis · Numerical continuation · MATLAB and MATCONT · Mechanistic modeling"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "My teaching experience includes undergraduate courses in mathematics, statistics, and mathematical biology.\n\n\n\n\n\n\n\n\nInstitution\nYears\nCourses\n\n\n\n\nUniversidad Arturo Prat\n2026\nMultivariable analysis, statistical methods, linear algebra\n\n\nUniversidad de Tarapacá\n2025\nLinear algebra, integral calculus\n\n\nUniversidad Católica del Maule\n2023–2024\nAlgebra, calculus, differential equations, biomathematics\n\n\nUniversidad Técnica Federico Santa María\n2015–2016\nAlgebra, linear algebra, calculus\n\n\nPontificia Universidad Católica de Valparaíso\n2015–2016\nAlgebra, linear algebra, calculus, differential equations\n\n\nUniversidad Adolfo Ibáñez\n2014–2016\nAlgebra, linear algebra, calculus"
+  }
+]
